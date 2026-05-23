@@ -1,16 +1,22 @@
-## Hi there 👋
+# 🛡️ Amir Hossein Nourzadeh | Security & Network Engineer
 
-<!--
-**anurzaddd/anurzaddd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 **IT Manager @ Mehrdarman Nikan Hospital** | CEH, CCNP, MCSA  
+🏥 Specialized in **Healthcare Cybersecurity**, **HIPAA/GDPR compliance**, **HL7/DICOM security**
 
-Here are some ideas to get you started:
+### 🔧 Core Skills
+- Network security (Cisco VLANs, Firewalls, CCNP)
+- Securing HIS/EHR/PACS systems
+- Threat analysis & incident response (CEH)
+- Automation with PowerShell & Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Coming soon
+- Hospital network segmentation scripts
+- HL7 traffic analyzer
+- Windows incident response toolkit
+
+### 📫 Contact
+📧 amirhosseinnourzadeh30@gmail.com  
+🔗 [LinkedIn](https://linkedin.com/in/amir-nourzadeh) (به‌زودی)
+
+---
+⚡ _"99.9% uptime is not a goal, it's a responsibility."_
