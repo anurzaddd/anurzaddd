@@ -49,7 +49,7 @@
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/anurzaddd" alt="anurzaddd's Github chart" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anurzaddd&bg_color=0d1117&color=00ff00&line=00ff00&point=ff0000&area=true&hide_border=true" width="90%"/>
 </p>
 
 ---
